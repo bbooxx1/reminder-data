@@ -1,4 +1,29 @@
 {
-  "generated_at": "2026-11-24T00:24:48.638Z",
-  "upcoming": []
+  "generated_at": "2026-11-29T20:45:00.925Z",
+  "upcoming": [
+    {
+      "type": "assignment",
+      "title": "Lab Exam II",
+      "course": "BIO110 - General Biology I",
+      "due_date": "2026-12-01T05:00:00.000Z"
+    },
+    {
+      "type": "event",
+      "title": "Week 15 — Review for the Final Exam",
+      "course": "WOS100-01: Body Politics: Gender, Culture, and Representation",
+      "due_date": "2026-12-01T05:00:00.000Z"
+    },
+    {
+      "type": "assignment",
+      "title": "Quiz Special Access: Lab Exam II",
+      "course": "BIO110 - General Biology I",
+      "due_date": "2026-12-01T22:00:00.000Z"
+    },
+    {
+      "type": "assignment",
+      "title": "Journal #5",
+      "course": "WRT120-60-66-77: Effective Writing I",
+      "due_date": "2026-12-02T17:00:00.000Z"
+    }
+  ]
 }

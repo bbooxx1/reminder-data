@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:45:00.925Z",
+  "generated_at": "2026-11-30T15:00:10.670Z",
   "upcoming": [
     {
       "type": "assignment",
@@ -24,6 +24,12 @@
       "title": "Journal #5",
       "course": "WRT120-60-66-77: Effective Writing I",
       "due_date": "2026-12-02T17:00:00.000Z"
+    },
+    {
+      "type": "assignment",
+      "title": "Lecture Homework Week 13 (Ch 45, 46)",
+      "course": "BIO110 - General Biology I",
+      "due_date": "2026-12-05T04:59:00.000Z"
     }
   ]
 }

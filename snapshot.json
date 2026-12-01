@@ -1,12 +1,6 @@
 {
-  "generated_at": "2026-11-30T15:00:10.670Z",
+  "generated_at": "2026-12-01T16:40:06.028Z",
   "upcoming": [
-    {
-      "type": "assignment",
-      "title": "Lab Exam II",
-      "course": "BIO110 - General Biology I",
-      "due_date": "2026-12-01T05:00:00.000Z"
-    },
     {
       "type": "event",
       "title": "Week 15 — Review for the Final Exam",
@@ -18,12 +12,6 @@
       "title": "Quiz Special Access: Lab Exam II",
       "course": "BIO110 - General Biology I",
       "due_date": "2026-12-01T22:00:00.000Z"
-    },
-    {
-      "type": "assignment",
-      "title": "Journal #5",
-      "course": "WRT120-60-66-77: Effective Writing I",
-      "due_date": "2026-12-02T17:00:00.000Z"
     },
     {
       "type": "assignment",

@@ -1,17 +1,11 @@
 {
-  "generated_at": "2026-12-08T17:12:53.906Z",
+  "generated_at": "2026-12-08T17:28:50.909Z",
   "upcoming": [
     {
       "type": "assignment",
       "title": "Final Exam",
       "course": "BIO110 - General Biology I",
       "due_date": "2026-12-09T05:00:00.000Z"
-    },
-    {
-      "type": "assignment",
-      "title": "ePortfolio",
-      "course": "WRT120-60-66-77: Effective Writing I",
-      "due_date": "2026-12-10T04:59:59.000Z"
     },
     {
       "type": "assignment",

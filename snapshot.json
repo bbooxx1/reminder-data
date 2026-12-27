@@ -1,4 +1,17 @@
 {
-  "generated_at": "2026-12-24T16:23:51.760Z",
-  "upcoming": []
+  "generated_at": "2026-12-27T00:52:24.686Z",
+  "upcoming": [
+    {
+      "type": "assignment",
+      "title": "Module 7 Application Assignment",
+      "course": "BIO280: Excel Skills for Biologists (winter 26/27)",
+      "due_date": "2026-12-30T04:59:59.000Z"
+    },
+    {
+      "type": "assignment",
+      "title": "Module 7 Knowledge Check",
+      "course": "BIO280: Excel Skills for Biologists (winter 26/27)",
+      "due_date": "2026-12-30T04:59:59.000Z"
+    }
+  ]
 }
